@@ -12,7 +12,7 @@ Application usage stats
 Website up-time monitoring    
 Application timing stats  
   
-**History**
+**History**  
 Deployment Hooks - Show deployment in performance timeline
 
 **UI**  
